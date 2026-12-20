@@ -88,8 +88,8 @@ export const successStories = [
 /* ------------------------------------------------------------------ */
 
 export const nextBatch = {
-  name: "Foundation Batch",
-  starts: "1 March 2027",
+  name: "JKP Constable · SI · Agniveer",
+  starts: "1 January 2027",
   timing: "Mon–Sat · 06:30 & 17:30",
   seatsLeft: 8,
   seatsTotal: 30,
@@ -121,6 +121,7 @@ export const mountainGallery = [
 ] as const;
 
 export const programmes = [
+  "JKP Constable / SI / Agniveer Batch",
   "Calisthenics",
   "Parkour & Movement",
   "Self-Defence (Girls & Women)",
