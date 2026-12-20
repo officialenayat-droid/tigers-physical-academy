@@ -9,6 +9,7 @@ import Letterbox, { Hud, RecDot } from "../ui/Letterbox";
 import { InstagramIcon } from "../ui/Icons";
 import { images } from "@/lib/images";
 import { site } from "@/lib/site";
+import { nextBatch } from "@/lib/content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 const fadeUp = (delay: number) => ({
@@ -57,6 +58,18 @@ export default function Hero() {
 
       {/* Content */}
       <motion.div style={{ y: contentY, opacity: fade }} className="relative z-20 mx-auto flex min-h-[100svh] max-w-7xl lg:h-full lg:min-h-0 flex-col justify-end px-4 pb-[calc(clamp(56px,9vh,96px)+2.5rem)] pt-28 sm:px-6 lg:px-8">
+        {/* Next-batch pill: visible without scrolling, links to the announcement band below */}
+        <motion.a
+          {...fadeUp(1.0)}
+          href="#next-batch"
+          className="group mb-6 inline-flex w-fit max-w-full items-center gap-3 border border-gold/50 bg-ink/60 py-2 pl-3 pr-4 backdrop-blur-md transition-colors hover:border-gold-bright hover:bg-olive-deep/80"
+        >
+          <span className="label shrink-0 bg-gold-bright px-2 py-1 text-[0.55rem] text-ink">New Batch</span>
+          <span className="text-sm leading-snug text-cream">
+            {nextBatch.name} <span className="text-cream/50">·</span> <span className="text-gold-bright">Starts {nextBatch.starts}</span>
+          </span>
+          <span aria-hidden className="text-gold-bright transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </motion.a>
         <motion.p {...fadeUp(1.2)} className="label flex items-center gap-3 text-[0.68rem] text-gold-bright">
           <span className="h-px w-10 bg-gold-bright" />
           Srinagar · Kashmir · Est. 2021

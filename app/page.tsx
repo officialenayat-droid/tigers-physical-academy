@@ -1,4 +1,5 @@
 import Hero from "@/components/home/Hero";
+import BatchAnnouncement from "@/components/home/BatchAnnouncement";
 import Founder from "@/components/home/Founder";
 import MissionBand from "@/components/home/MissionBand";
 import Disciplines from "@/components/home/Disciplines";
@@ -12,6 +13,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <BatchAnnouncement />
       <PressTicker />
       <Founder />
       <MissionBand />
